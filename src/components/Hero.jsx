@@ -31,17 +31,13 @@ function Hero() {
               solutions.
             </p>
 
-            <div className="mt-8 flex gap-4">
-              <button className="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition duration-300">
-                Download CV
-              </button>
-
+            <div className="mt-8">
               <a
-  href="#contact"
-  className="border border-blue-600 text-blue-600 px-6 py-3 rounded-lg hover:bg-blue-600 hover:text-white transition duration-300 inline-block"
->
-  Contact Me
-</a>
+                href="#contact"
+                className="border border-blue-600 text-blue-600 px-6 py-3 rounded-lg hover:bg-blue-600 hover:text-white transition duration-300 inline-block"
+              >
+                Contact Me
+              </a>
             </div>
           </div>
 
@@ -50,8 +46,7 @@ function Hero() {
             <img
               src={profile}
               alt="Syed Moez Raza Zaidi"
-              className="w-80
-               h-91 rounded-full object-cover border-4 border-blue-500 shadow-2xl"
+              className="w-80 h-91 rounded-full object-cover border-4 border-blue-500 shadow-2xl"
             />
           </div>
 
